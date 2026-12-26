@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<style>
+.w{animation:w linear infinite}@keyframes w{to{transform:translateX(-960px)}}
+.t{opacity:0;animation:t 16s linear infinite}
+@keyframes t{0%{opacity:1;clip-path:inset(0 100% 0 0);animation-timing-function:steps(28)}8.8%{opacity:1;clip-path:inset(0 0 0 0)}24.0%{opacity:1;clip-path:inset(0 0 0 0)}25.0%,100%{opacity:0;clip-path:inset(0 0 0 0)}}
+@media(prefers-reduced-motion:reduce){.w,.t{animation:none}.t:nth-of-type(2){opacity:1}}
+</style>
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#07131f"/><stop offset="1" stop-color="#0d3b4f"/></linearGradient><clipPath id="r"><rect width="960" height="300" rx="14"/></clipPath></defs>
+<g clip-path="url(#r)"><rect width="960" height="300" fill="url(#g)"/>
+<path class="w" style="animation-duration:17s" d="M0 236 q240 -60 480 0 t480 0 q240 -60 480 0 t480 0 V300 H0Z" fill="#15627a" opacity="0.55"/><path class="w" style="animation-duration:12s" d="M0 252 q240 -46 480 0 t480 0 q240 -46 480 0 t480 0 V300 H0Z" fill="#1c8aa0" opacity="0.5"/><path class="w" style="animation-duration:8s" d="M0 270 q240 -34 480 0 t480 0 q240 -34 480 0 t480 0 V300 H0Z" fill="#35c2cf" opacity="0.55"/>
+<text x="480" y="118" text-anchor="middle" font-size="64" font-weight="700" letter-spacing="-1.5" fill="#fff">Shota Horie</text>
+<text class="t" x="480" y="172" text-anchor="middle" font-size="30" fill="#d9f3f7" style="animation-delay:0s">From data to decisions.</text><text class="t" x="480" y="172" text-anchor="middle" font-size="30" fill="#d9f3f7" style="animation-delay:4s">From ideas to products.</text><text class="t" x="480" y="172" text-anchor="middle" font-size="30" fill="#d9f3f7" style="animation-delay:8s">Causal inference / Bayesian statistics</text><text class="t" x="480" y="172" text-anchor="middle" font-size="30" fill="#d9f3f7" style="animation-delay:12s">Next.js / TypeScript / Supabase</text></g>
+</svg>
