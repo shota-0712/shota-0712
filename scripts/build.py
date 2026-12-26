@@ -23,24 +23,17 @@ def wave(y, amp, color, sec, op):
 
 
 def header():
-    lines = ["From data to decisions.", "From ideas to products.", "Causal inference / Bayesian statistics", "Next.js / TypeScript / Supabase"]
-    each, total = 4, 4 * len(lines)
-    q = 100 / len(lines)
-    typed = "".join(
-        f'<text class="t" x="480" y="172" text-anchor="middle" font-size="30" fill="#d9f3f7" style="animation-delay:{i * each}s">{t}</text>'
-        for i, t in enumerate(lines))
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" font-family="{FONT}">
 <style>
 .w{{animation:w linear infinite}}@keyframes w{{to{{transform:translateX(-960px)}}}}
-.t{{opacity:0;animation:t {total}s linear infinite}}
-@keyframes t{{0%{{opacity:1;clip-path:inset(0 100% 0 0);animation-timing-function:steps(28)}}{q * .35:.1f}%{{opacity:1;clip-path:inset(0 0 0 0)}}{q - 1:.1f}%{{opacity:1;clip-path:inset(0 0 0 0)}}{q:.1f}%,100%{{opacity:0;clip-path:inset(0 0 0 0)}}}}
-@media(prefers-reduced-motion:reduce){{.w,.t{{animation:none}}.t:nth-of-type(2){{opacity:1}}}}
+.t{{animation:t 2s steps(38) both}}@keyframes t{{from{{clip-path:inset(0 100% 0 0)}}to{{clip-path:inset(0 0 0 0)}}}}
+@media(prefers-reduced-motion:reduce){{.w,.t{{animation:none}}}}
 </style>
 <defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#07131f"/><stop offset="1" stop-color="#0d3b4f"/></linearGradient><clipPath id="r"><rect width="960" height="300" rx="14"/></clipPath></defs>
 <g clip-path="url(#r)"><rect width="960" height="300" fill="url(#g)"/>
 {wave(236, 60, "#15627a", 17, .55)}{wave(252, 46, "#1c8aa0", 12, .5)}{wave(270, 34, "#35c2cf", 8, .55)}
 <text x="480" y="118" text-anchor="middle" font-size="64" font-weight="700" letter-spacing="-1.5" fill="#fff">Shota Horie</text>
-{typed}</g>
+<text class="t" x="480" y="172" text-anchor="middle" font-size="30" fill="#d9f3f7">Causal inference / Bayesian statistics</text></g>
 </svg>
 '''
 

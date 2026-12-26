@@ -1,9 +1,9 @@
-<img src="assets/header.svg" width="100%" alt="Shota Horie. From data to decisions. From ideas to products.">
+<img src="assets/header.svg" width="100%" alt="Shota Horie. Causal inference / Bayesian statistics">
 
-<p align="center">
-  Graduate student at Tokyo University of Science, early in my data science career.<br>
-  I study how advertising affects sales, and I build software for local businesses.
-</p>
+I'm a graduate student at Tokyo University of Science, doing research in marketing science. I'm still early in my data science career.
+
+- **Main fields:** Marketing science, causal inference, econometrics, Bayesian statistics
+- **Certification:** Japan Statistical Society Certificate (統計検定), Grade Pre-1, with the top performance award (最優秀成績賞)
 
 ## Tools I use
 
@@ -20,12 +20,14 @@
 
 ## Research
 
-**Causal inference for marketing mix models.** How much did an ad really add, and how much would have sold anyway?
-I'm learning to separate the two with Bayesian models for my master's research, which is still in progress.
+**Copula-based endogeneity correction for marketing mix models (MMM)**<br>
+Ad spending is often planned around expected demand, which makes it hard to tell what the ads themselves caused.
+I study models that use copulas to correct for this, and the identification conditions that are specific to MMM.<br>
+Master's thesis in progress. The repository is private.
 
 ## Product
 
-**[KeyExpress Reply](https://meo.keyexpress.co.jp)** ([demo](https://demo.meo.keyexpress.co.jp))<br>
+**[KeyExpress Reply](https://meo.keyexpress.co.jp)**<br>
 AI-assisted Google review replies and LINE messaging for stores in Japan.<br>
 `Next.js` `TypeScript` `Supabase`
 
