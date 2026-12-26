@@ -23,15 +23,13 @@
 **Causal inference for marketing mix models.** How much did an ad really add, and how much would have sold anyway?
 I work on Bayesian models that separate the two. This is my master's research, in progress.
 
-## Projects
+## Product
 
 **[KeyExpress Reply](https://meo.keyexpress.co.jp)** ([demo](https://demo.meo.keyexpress.co.jp))<br>
 AI-assisted Google review replies and LINE messaging for stores in Japan.<br>
 `Next.js` `TypeScript` `Supabase`
 
-**[AutoFill JP](https://github.com/shota-0712/autofill-jp)**<br>
-A Chrome extension that learns how you fill in Japanese forms and fills them in next time. Your data stays in the browser.<br>
-`JavaScript` `Chrome Extension`
+Side project: [AutoFill JP](https://github.com/shota-0712/autofill-jp), a small Chrome extension for filling in Japanese forms.
 
 ## GitHub activity
 
