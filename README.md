@@ -3,7 +3,7 @@
 I'm a graduate student at Tokyo University of Science, doing research in marketing science. I'm still early in my data science career.
 
 - **Main fields:** Marketing science, causal inference, econometrics, Bayesian statistics
-- **Certification:** Japan Statistical Society Certificate (統計検定), Grade Pre-1, with the top performance award (最優秀成績賞)
+- **Certification:** Japan Statistical Society Certificate Grade Pre-1 (統計検定準1級 最優秀成績賞)
 
 ## Tools I use
 
@@ -20,10 +20,11 @@ I'm a graduate student at Tokyo University of Science, doing research in marketi
 
 ## Research
 
-**Copula-based endogeneity correction for marketing mix models (MMM)**<br>
+**When does copula-based endogeneity correction work in marketing mix models (MMM)?**<br>
 Ad spending is often planned around expected demand, which makes it hard to tell what the ads themselves caused.
-I study models that use copulas to correct for this, and the identification conditions that are specific to MMM.<br>
-Master's thesis in progress. The repository is private.
+Copula corrections are one way to deal with this. In MMM, though, the effect of an ad carries over into later weeks.
+I study the identification conditions under which the correction still holds in that setting.<br>
+Master's thesis in progress.
 
 ## Product
 
