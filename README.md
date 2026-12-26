@@ -1,11 +1,11 @@
 <img src="assets/header.svg" width="100%" alt="Shota Horie. From data to decisions. From ideas to products.">
 
 <p align="center">
-  I research how advertising drives sales, and I build software for local businesses.<br>
-  Graduate School of Management, Tokyo University of Science
+  Graduate student at Tokyo University of Science, early in my data science career.<br>
+  I study how advertising affects sales, and I build software for local businesses.
 </p>
 
-## Tech stack
+## Tools I use
 
 <table>
   <tr>
@@ -21,7 +21,7 @@
 ## Research
 
 **Causal inference for marketing mix models.** How much did an ad really add, and how much would have sold anyway?
-I work on Bayesian models that separate the two. This is my master's research, in progress.
+I'm learning to separate the two with Bayesian models for my master's research, which is still in progress.
 
 ## Product
 
