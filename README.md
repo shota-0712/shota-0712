@@ -29,10 +29,31 @@ Master's thesis in progress.
 ## Product
 
 **[KeyExpress Reply](https://meo.keyexpress.co.jp)**<br>
-AI-assisted Google review replies and LINE messaging for stores in Japan.<br>
+AI-assisted Google review replies and LINE messaging for stores in Japan. I lead the product and its development.<br>
 `Next.js` `TypeScript` `Supabase`
 
-Side project: [AutoFill JP](https://github.com/shota-0712/autofill-jp), a small Chrome extension for filling in Japanese forms.
+## Websites I built
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://i-chi-bi.com"><img src="assets/site-ichibi.jpg" alt="Website of Ichibi, a soba restaurant"></a><br>
+      <b><a href="https://i-chi-bi.com">一期一美</a></b><br>
+      Soba restaurant in Kimitsu, Chiba<br>
+      <code>React</code> <code>TypeScript</code> <code>Tailwind CSS</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://pal-crepe.com"><img src="assets/site-pal.jpg" alt="Website of Palcrepe, a rice flour crepe shop"></a><br>
+      <b><a href="https://pal-crepe.com">Palcrepe</a></b><br>
+      Rice flour crepe shop in Kimitsu, Chiba<br>
+      <code>React</code> <code>TypeScript</code> <code>Tailwind CSS</code>
+    </td>
+  </tr>
+</table>
+
+## Side project
+
+[AutoFill JP](https://github.com/shota-0712/autofill-jp), a small Chrome extension for filling in Japanese forms.
 
 ## GitHub activity
 
