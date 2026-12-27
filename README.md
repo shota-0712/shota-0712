@@ -2,6 +2,7 @@
 
 I'm a graduate student at Tokyo University of Science, doing research in marketing science. I'm still early in my data science career.
 
+- **Portfolio:** [shota-0712.github.io](https://shota-0712.github.io) (in Japanese)
 - **Main fields:** Marketing science, causal inference, econometrics, Bayesian statistics
 - **Certification:** Japan Statistical Society Certificate Grade Pre-1 (統計検定準1級 最優秀成績賞)
 
